@@ -1,4 +1,16 @@
 <img width="1672" height="941" alt="a_wide_professional_dark_themed_marketing_banner" src="https://github.com/user-attachments/assets/5fc8a772-ff76-4340-91e1-356de6548e47" />
+## 🚀 My SEO Expertise
+
+![SEO](https://img.shields.io/badge/SEO-Strategy-gold)
+![Guest Posting](https://img.shields.io/badge/Guest-Posting-black)
+![Link Building](https://img.shields.io/badge/Link-Building-red)
+![Digital Marketing](https://img.shields.io/badge/Digital-Marketing-blue)
+![Healthcare SEO](https://img.shields.io/badge/Healthcare-SEO-green)
+![SaaS SEO](https://img.shields.io/badge/SaaS-SEO-purple)
+![Publisher Outreach](https://img.shields.io/badge/Publisher-Outreach-orange)
+![Backlink Analysis](https://img.shields.io/badge/Backlink-Analysis-yellow)
+
+
 
 # Hi, I'm Jabran Javed 👋
 
