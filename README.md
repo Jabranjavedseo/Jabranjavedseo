@@ -1,3 +1,4 @@
+<img width="1672" height="941" alt="a_wide_professional_dark_themed_marketing_banner" src="https://github.com/user-attachments/assets/5fc8a772-ff76-4340-91e1-356de6548e47" />
 
 # Hi, I'm Jabran Javed 👋
 
