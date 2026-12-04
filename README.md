@@ -43,3 +43,19 @@ I help businesses strengthen their online presence through strategic guest posti
 ---
 
 **Founder – THE RANK UP SOLUTION**
+## 📂 Featured SEO Projects
+
+### 🏥 Healthcare SEO & Link Building
+[View Healthcare Case Study](https://github.com/Jabranjavedseo/seo-portfolio/blob/main/healthcare-seo.md)
+
+### 💻 SaaS & Technology Link Building
+[View SaaS Case Study](https://github.com/Jabranjavedseo/seo-portfolio/blob/main/saas-link-building.md)
+
+### 👔 Fashion & Lifestyle Link Building
+[View Fashion Case Study](https://github.com/Jabranjavedseo/seo-portfolio/blob/main/fashion-link-building.md)
+
+## 🌐 Connect With Me
+
+- [Portfolio Website](https://jabranjavedseoepert.netlify.app/)
+- [LinkedIn](https://www.linkedin.com/in/jabranjaveed/)
+- [WhatsApp](https://wa.me/923401330954)
